@@ -240,7 +240,7 @@
   },
   {
    "date": "2026-12-12",
-   "topic": "",
+   "topic": "serving and vessels",
    "title": "🍶 今日の酒ことば — 12月12日",
    "html": "<h3>漢字</h3>\n<ul>\n<li>燗 — 音読み: カン / 訓読み: (常用の訓読みなし) — warming sake; heated sake. Sake is one of the few drinks served across a wide range of temperatures, and this kanji is the key to the warm side: <ruby>燗酒<rt>かんざけ</rt></ruby>.</li>\n<li>冷 — 音読み: レイ / 訓読み: つめ-たい, ひ-える, ひ-やす — cold; to chill. It names the cold side, as in <ruby>冷酒<rt>れいしゅ</rt></ruby>, and the tricky word <ruby>冷<rt>ひ</rt></ruby>や.</li>\n</ul>\n<h3>ことば</h3>\n<ul>\n<li><ruby>燗酒<rt>かんざけ</rt></ruby> — warmed sake. Usually heated in a ceramic flask (<ruby>徳利<rt>とっくり</rt></ruby>) set in hot water. Often just called お<ruby>燗<rt>かん</rt></ruby>.</li>\n<li><ruby>熱燗<rt>あつかん</rt></ruby> — hot sake, around 50°C. The classic winter order at an izakaya.</li>\n<li>ぬる<ruby>燗<rt>ぬるかん</rt></ruby> — lukewarm sake, around 40°C, close to body temperature. Many brewers say rich <ruby>純米酒<rt>じゅんまいしゅ</rt></ruby> shows its best here.</li>\n<li><ruby>冷酒<rt>れいしゅ</rt></ruby> — chilled sake, from the refrigerator (roughly 5–15°C). Aromatic <ruby>吟醸酒<rt>ぎんじょうしゅ</rt></ruby> is usually served this way.</li>\n<li><ruby>冷<rt>ひ</rt></ruby>や — traditionally, sake at ROOM temperature, unheated: before refrigerators, \"cold\" simply meant \"not warmed\". Today some people use it for chilled sake too, so if it matters, ask 「<ruby>常温<rt>じょうおん</rt></ruby>ですか、冷酒ですか」.</li>\n</ul>\n<h3>例文</h3>\n<p><ruby>寒<rt>さむ</rt></ruby>い夜は熱燗もいいが、この<ruby>純米酒<rt>じゅんまいしゅ</rt></ruby>はぬる燗にすると<ruby>旨味<rt>うまみ</rt></ruby>がやわらかく<ruby>広<rt>ひろ</rt></ruby>がる。</p>\n<p><span class=\"spoiler\" tabindex=\"0\" title=\"Tap to reveal\">On a cold night hot sake is nice, but this junmai sake opens up its savory depth softly when you serve it lukewarm.</span></p>",
    "text": "  🍶 今日の酒ことば — 12月12日  \n\n  漢字  \n  燗 — 音読み: カン / 訓読み: (常用の訓読みなし) — warming sake; heated sake. Sake is one of the few drinks served across a wide range of temperatures, and this kanji is the key to the warm side: 燗酒（かんざけ）.\n  冷 — 音読み: レイ / 訓読み: つめ たい, ひ える, ひ やす — cold; to chill. It names the cold side, as in 冷酒（れいしゅ）, and the tricky word 冷（ひ）や.\n\n  ことば  \n  燗酒（かんざけ） — warmed sake. Usually heated in a ceramic flask (徳利（とっくり）) set in hot water. Often just called お燗（かん）.\n  熱燗（あつかん） — hot sake, around 50°C. The classic winter order at an izakaya.\n  ぬる燗（ぬるかん） — lukewarm sake, around 40°C, close to body temperature. Many brewers say rich 純米酒（じゅんまいしゅ） shows its best here.\n  冷酒（れいしゅ） — chilled sake, from the refrigerator (roughly 5–15°C). Aromatic 吟醸酒（ぎんじょうしゅ） is usually served this way.\n  冷（ひ）や — traditionally, sake at ROOM temperature, unheated: before refrigerators, \"cold\" simply meant \"not warmed\". Today some people use it for chilled sake too, so if it matters, ask 「常温（じょうおん）ですか、冷酒ですか」.\n\n  例文  \n寒（さむ）い夜は熱燗もいいが、この純米酒（じゅんまいしゅ）はぬる燗にすると旨味（うまみ）がやわらかく広（ひろ）がる。\n  On a cold night hot sake is nice, but this junmai sake opens up its savory depth softly when you serve it lukewarm.  \n"
@@ -703,18 +703,18 @@
    "date": "2026-12-11"
   },
   {
-   "kanji": "含",
-   "on": "ガン",
-   "kun": "ふく-む、ふく-める",
-   "meaning": "to hold in the mouth; contain",
-   "date": "2026-12-10"
+   "kanji": "燗",
+   "on": "カン",
+   "kun": "",
+   "meaning": "warming sake; heated sake",
+   "date": "2026-12-12"
   },
   {
-   "kanji": "韻",
-   "on": "イン",
-   "kun": "",
-   "meaning": "rhyme, resonance, lingering tone",
-   "date": "2026-12-10"
+   "kanji": "冷",
+   "on": "レイ",
+   "kun": "つめ-たい, ひ-える, ひ-やす",
+   "meaning": "cold; to chill",
+   "date": "2026-12-12"
   }
  ],
  "words": [
@@ -2119,32 +2119,39 @@
    "date": "2026-12-11"
   },
   {
-   "word": "上立ち香",
-   "reading": "うわだちか",
-   "meaning": "aroma from the glass before sipping",
-   "topic": "tasting terms",
-   "date": "2026-12-10"
+   "word": "燗酒",
+   "reading": "かんざけ",
+   "meaning": "warmed sake",
+   "topic": "serving and vessels",
+   "date": "2026-12-12"
   },
   {
-   "word": "含み香",
-   "reading": "ふくみか",
-   "meaning": "aroma sensed with sake in the mouth (retronasal)",
-   "topic": "tasting terms",
-   "date": "2026-12-10"
+   "word": "熱燗",
+   "reading": "あつかん",
+   "meaning": "hot sake, about 50°C",
+   "topic": "serving and vessels",
+   "date": "2026-12-12"
   },
   {
-   "word": "余韻",
-   "reading": "よいん",
-   "meaning": "lingering finish, aftertaste",
-   "topic": "tasting terms",
-   "date": "2026-12-10"
+   "word": "ぬる燗",
+   "reading": "ぬるかん",
+   "meaning": "lukewarm sake, about 40°C",
+   "topic": "serving and vessels",
+   "date": "2026-12-12"
   },
   {
-   "word": "キレ",
-   "reading": "キレ",
-   "meaning": "clean cut/finish after swallowing",
-   "topic": "tasting terms",
-   "date": "2026-12-10"
+   "word": "冷酒",
+   "reading": "れいしゅ",
+   "meaning": "chilled sake, about 5-15°C",
+   "topic": "serving and vessels",
+   "date": "2026-12-12"
+  },
+  {
+   "word": "冷や",
+   "reading": "ひや",
+   "meaning": "room-temperature (unheated) sake; sometimes used for chilled",
+   "topic": "serving and vessels",
+   "date": "2026-12-12"
   }
  ],
  "topics": [
@@ -2157,7 +2164,8 @@
   "pasteurization and storage",
   "grades",
   "brewery roles and tools",
-  "tasting terms"
+  "tasting terms",
+  "serving and vessels"
  ],
  "exhausted": false
 }
